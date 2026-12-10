@@ -19,7 +19,7 @@ familyName: "Alyamama"
 outputDir: ../fonts
 vfDir: $outputDir/variable
 ttDir: $outputDir/ttf
-# otDir: $outputDir/otf
+otDir: $outputDir/otf
 woffDir: $outputDir/webfonts
 
 # The following entries, which are either "true" or "false"
@@ -28,12 +28,12 @@ woffDir: $outputDir/webfonts
 # buildVariable: true
 # buildStatic: true
 # buildTTF: true
-buildOTF: false
+buildOTF: true
 buildSmallCap: false
 
 # The next flags control autohinting.
 autohintTTF: true
-# autohintOTF: false
+autohintOTF: true
 ttfaUseScript: true  # Set this to true if your font is not Latin
 
 # The "fix" operation can optionally fix some problems which
